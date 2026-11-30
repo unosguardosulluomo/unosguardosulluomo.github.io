@@ -6,7 +6,14 @@
     <description>Notizie, indagini e dossier indipendenti su politica, geopolitica, economia e società.</description>
     <language>it-IT</language>
     <atom:link href="https://unosguardosulluomo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <item><title>GIORGIA, PRIMA GLI ITALIANI</title><link>https://unosguardosulluomo.github.io/article-geopolitica-politica-italiana-meloni-ucraina-interesse-nazionale.html</link><guid isPermaLink="true">https://unosguardosulluomo.github.io/article-geopolitica-politica-italiana-meloni-ucraina-interesse-nazionale.html</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><category>Politica italiana</category><description>Dopo il raid ucraino a Bengasi, Meloni separa il sostegno a Kiev dall’interesse nazionale italiano: Libia, energia, migrazioni e consenso.</description></item>
+    <item>
+      <title>GIORGIA, PRIMA GLI ITALIANI</title>
+      <link>https://unosguardosulluomo.github.io/article-geopolitica-politica-italiana-meloni-ucraina-interesse-nazionale.html</link>
+      <guid isPermaLink="true">https://unosguardosulluomo.github.io/article-geopolitica-politica-italiana-meloni-ucraina-interesse-nazionale.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Politica italiana</category>
+      <description>Dopo il raid ucraino a Bengasi, Meloni separa il sostegno a Kiev dall’interesse nazionale italiano: Libia, energia, migrazioni e consenso.</description>
+    </item>
     <item>
       <title>CONTE, DA COMMISSARIO A TESTIMONE CONTRO SE STESSO</title>
       <link>https://unosguardosulluomo.github.io/article-geopolitica-politica-italiana-conte-commissione-covid.html</link>
